@@ -562,4 +562,4 @@ Apache 2.0 - See [LICENSE](LICENSE) for details.
 - [AI Model Guide](docs/ai_models.md)
 - [Vision System Guide](docs/vision_setup.md)
 - [API Documentation](docs/api_reference.md)
-- [Troubleshooting Guide](docs/troubleshooting.md)
+- [Troubleshooting Guide](docs/troubleshooting.md) 
